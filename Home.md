@@ -5,7 +5,7 @@ Welcome to the BICCN-Anatomy-Paper-Package wiki!
 # Links of interest
 
 * Package website
-* Article(s) link(s)
+* Article links
 * BIL landing page
 
 
