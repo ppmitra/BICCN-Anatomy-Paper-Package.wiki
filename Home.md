@@ -23,6 +23,12 @@ This effort contributed ...
 
 ## Data types
 
+### Imaging data
+
+### Tracer injections
+
+### Single neuron tracings
+
 ## Analysis tools
 
 ## Example use cases
