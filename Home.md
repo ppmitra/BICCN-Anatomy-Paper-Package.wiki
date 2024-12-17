@@ -26,6 +26,7 @@ The BRAIN Initiative Cell Census Network is a consortium ...
 ### Tracer injections
 
 ### Single neuron tracings
+Heterogeneity in dataset links e.g. fMOST swc table with detailed metadata Peng and Huang, or heteoregeneous data which need curation in BIL.
 
 ## Analysis tools
 
