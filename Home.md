@@ -31,6 +31,16 @@ This effort contributed ...
 
 ## Analysis tools
 
+### Yang Lab
+
+### Osten Lab
+
+### CAR
+
+### HortaCloud
+
+### nTracer2
+
 ## Example use cases
 
 # Further information
