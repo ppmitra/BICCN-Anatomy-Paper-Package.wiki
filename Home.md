@@ -1,7 +1,7 @@
 Welcome to the BICCN-Anatomy-Paper-Package wiki!
 
 
-# What is the BICCN Anatomy Workgroup Package?
+# What is the BICCN Anatomy Package?
 
 The BRAIN Initiative Cell Census Network is a consortium ...
 (for reference: https://knowledge.brain-map.org/program/biccn)
