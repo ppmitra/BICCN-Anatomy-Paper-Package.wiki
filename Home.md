@@ -17,9 +17,11 @@ The BRAIN Initiative Cell Census Network is a consortium ...
 
 # How to use the data and analysis resources?
 
-## Data types
+## Data modalities
 
 ### Imaging data
+
+### Cell Density
 
 ### Tracer injections
 
@@ -27,15 +29,19 @@ The BRAIN Initiative Cell Census Network is a consortium ...
 
 ## Analysis tools
 
-### Yang Lab
+### Single neuron tracing
 
-### Osten Lab
+#### Yang Lab
 
-### CAR
+#### Osten Lab
 
-### HortaCloud
+#### CAR
 
-### nTracer2
+#### HortaCloud
+
+#### nTracer2
+
+### Spatial registration and brain atlases
 
 ## Example use cases
 
