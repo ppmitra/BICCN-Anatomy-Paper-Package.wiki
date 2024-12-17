@@ -15,10 +15,6 @@ The BRAIN Initiative Cell Census Network is a consortium ...
   * Mouse brain cell type atlas package: https://www.nature.com/immersive/d42859-023-00069-2/index.html
   * Cell atlas of the adult and developing human brain at the transcriptional, epigenetic, and functional levels: https://www.science.org/collections/brain-cell-census
 
-# Data modalities
-
-This effort contributed ...
-
 # How to use the data and analysis resources?
 
 ## Data types
